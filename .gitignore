@@ -1,0 +1,34 @@
+# Virtual environment
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Environment & secrets
+.env
+
+
+# Generated project files
+projects/*
+
+# Media / temp files
+*.wav
+*.mp3
+*.m4a
+*.mp4
+temp-*.*
+*.log
+
+# Stock music 
+stock_music/*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Python metadata
+*.egg-info/
